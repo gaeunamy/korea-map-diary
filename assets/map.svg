@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect x="10" y="10" width="180" height="180" rx="20" fill="#E8F4F8" stroke="#B0D4E3" stroke-width="4"/>
+  <circle cx="100" cy="90" r="40" fill="#FFB7B2" />
+  <text x="100" y="150" font-size="20" font-weight="bold" fill="#333" text-anchor="middle">나만의 조각 지도</text>
+  <text x="100" y="175" font-size="12" fill="#666" text-anchor="middle">(여기에 진짜 지도가 들어갑니다)</text>
+</svg>
